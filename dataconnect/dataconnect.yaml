@@ -1,0 +1,13 @@
+specVersion: "v1"
+serviceId: "autobridge-49862-2-service"
+location: "us-east4"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "autobridge-49862-2-database"
+      cloudSql:
+        instanceId: "autobridge-49862-instance"
+        # schemaValidation: "STRICT"     # STRICT mode makes Postgres schema match Data Connect exactly.
+        # schemaValidation: "COMPATIBLE" # COMPATIBLE mode makes Postgres schema compatible with Data Connect.
+connectorDirs: ["./example"]
